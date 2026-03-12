@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For premium animations and step transitions"
+  "recharts": "For the vocal features data visualization"
+  "lucide-react": "For emergency dashboard iconography"
+  "clsx": "For conditional class name joining"
+  "tailwind-merge": "For merging tailwind classes safely"
+  "date-fns": "For formatting call log timestamps"
+
+images: []
+
+notes:
+  - "The app operates as a purely frontend simulation of an SER (Speech Emotion Recognition) pipeline."
+  - "Dark mode is enforced as the primary aesthetic for the emergency dashboard."
